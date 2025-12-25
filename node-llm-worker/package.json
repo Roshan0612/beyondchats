@@ -1,0 +1,19 @@
+{
+  "name": "beyondchats-llm-worker",
+  "version": "1.0.0",
+  "description": "Node.js LLM pipeline for BeyondChats content rewriting",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {}
+}
